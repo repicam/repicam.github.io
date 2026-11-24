@@ -42,7 +42,7 @@
     "projects" : [ {
       "name" : "CompoundDays",
       "url" : "",
-      "description" : "Aplicación personal de productividad (tareas, hábitos y calendario). Bot de Telegram para capturar desde el móvil, también por voz, e integración con Google Calendar. API en Java 25 y Spring Boot 4 con Spring Security (JWT), PostgreSQL y Flyway; front en Angular 21 y PrimeNG; worker en Python que transcribe audio con Whisper y resúmenes de enlaces con IA (Gemini, Groq). Desplegada con Docker en un VPS propio, con despliegue automático y copias de seguridad.",
+      "description" : "Aplicación personal de productividad (tareas, hábitos y calendario). Bot de Telegram para capturar desde el móvil, también por voz, e integración con Google Calendar. API en Java 25 y Spring Boot 4 con Spring Security (JWT), PostgreSQL y Flyway; front en Angular 21 y PrimeNG; worker en Python que transcribe audio con Whisper y resúmenes de enlaces con IA (Gemini, Groq). Desplegada con Docker en un VPS propio y copias de seguridad.",
       "technologies" : [ "Java", "Spring Boot", "Spring Data JPA", "Spring Security", "PostgreSQL", "Flyway", "Angular", "PrimeNG", "Python", "Docker", "Telegram Bot API", "Google Calendar API" ]
     } ],
     "education" : [ {
