@@ -11,11 +11,11 @@
     "experience" : [ {
       "company" : "Attrim Group",
       "via" : "",
-      "sector" : "Sector público · Smart city",
+      "sector" : "Sector público · Smart city · Proyecto interno",
       "role" : "Desarrollador backend senior",
       "start" : "2025-08",
       "end" : "",
-      "description" : "Desarrollo en varios proyectos de smart city multitenant para ayuntamientos: plataformas de gestión del agua, vertidos, partes de trabajo y turismo, entre otras.",
+      "description" : "He participado en varios proyectos de cliente sobre smart city multitenant para ayuntamientos: plataformas de gestión del agua, vertidos, partes de trabajo y turismo, entre otras.\nActualmente trabajo en proyectos internos relacionados con IA",
       "achievements" : [ "Reduje la carga de la plataforma extrayendo sus módulos críticos a microservicios.", "Detecté la sobrecarga de la base de datos y cacheé las consultas más repetidas, invalidando la caché al crear o editar para no servir datos desactualizados.", "Diseñé y desarrollé de principio a fin un proyecto de gestión de vertidos, consumos y contratos de agua: requisitos, arquitectura e implementación.", "Impartí un workshop interno de Claude Code y di soporte a los compañeros en su adopción." ],
       "technologies" : [ "Java", "Spring Boot", "Spring Data", "Spring Cloud", "Spring Security", "Angular", "PrimeNG", "PostgreSQL", "GitLab", "Caché redis", "RabbitMQ" ]
     }, {
